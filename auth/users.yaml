@@ -1,0 +1,12 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@test.com
+      name: 管理员
+      password: pbkdf2_sha256$600000$qzjAL7HNuxKnbvLbCpH1mQ==$ZRmPd8UXP37fzweM578bKuA/rZuOhpmmfIJGoODNzHI=
+      role: admin
+    teacher:
+      email: teacher@test.com
+      name: 教师用户
+      password: pbkdf2_sha256$600000$8C5iyDb7gnXcsHReB3nlDA==$FvsMGDxFKuQLrZCk0pR7H7W2mnP1DMskxTpAOZYyhXc=
+      role: teacher

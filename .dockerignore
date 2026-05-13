@@ -1,0 +1,30 @@
+# VCS and editor noise
+.git
+.idea
+.vscode
+.DS_Store
+
+# Python cache and test artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment files
+.env
+.env.*
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Runtime data
+logs/
+uploads/
+reports/
+knowledge_base/vector_store/
+
+# Local generated data
+*.log

@@ -1,0 +1,26 @@
+app:
+  name: 学生成绩分析系统
+  version: v6.0
+
+subjects:
+  - 语文
+  - 数学
+  - 英语
+
+score:
+  pass_line: 60
+  excellent_line: 90
+
+report:
+  output_dir: reports
+
+database:
+  table_name: student_scores
+
+# Kimi (Moonshot AI) 配置
+# 实际密钥请在 .env 文件中配置：KIMI_API_KEY
+kimi:
+  base_url: https://api.moonshot.cn/v1
+  model: moonshot-v1-8k
+  embedding_model: text-embedding-v1
+  temperature: 0.3
